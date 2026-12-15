@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>我的个人博客</title><link>https://2005021046t-ctrl.github.io/my-blog/</link><description>Recent content on 我的个人博客</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Wed, 25 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://2005021046t-ctrl.github.io/my-blog/index.xml" rel="self" type="application/rss+xml"/><item><title>关于</title><link>https://2005021046t-ctrl.github.io/my-blog/about/</link><pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate><guid>https://2005021046t-ctrl.github.io/my-blog/about/</guid><description>&lt;h2 id="个人简介"&gt;个人简介&lt;/h2&gt;
 &lt;p&gt;&lt;strong&gt;姓名&lt;/strong&gt;: 田海雷
 &lt;strong&gt;专业&lt;/strong&gt;: 地质学(地球信息科学与技术)&lt;/p&gt;
-&lt;p&gt;&lt;img alt="个人照片" decoding="async" loading="lazy" src="https://2005021046t-ctrl.github.io/my-blog/images/profile.png"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="个人照片" decoding="async" loading="lazy" src="../images/profile.png"&gt;&lt;/p&gt;
 &lt;p&gt;我是一名本科生，正在学习Linux系统管理、Shell脚本与Web部署。&lt;/p&gt;</description></item><item><title>实验三：Linux Shell 编程及 Makefile 实践</title><link>https://2005021046t-ctrl.github.io/my-blog/posts/experiment-3/</link><pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate><guid>https://2005021046t-ctrl.github.io/my-blog/posts/experiment-3/</guid><description>&lt;p&gt;##实验目的与内容&lt;/p&gt;
 &lt;p&gt;本次实验练习使用 Vim 编写 Bash Shell 脚本，掌握变量、read 输入、条件判断、case 分支、for 循环、日期日志记录及脚本调试，并结合 Makefile 进行实践。&lt;/p&gt;
 &lt;h2 id="实验步骤摘要"&gt;实验步骤摘要&lt;/h2&gt;
