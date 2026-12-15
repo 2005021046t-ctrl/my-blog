@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Awk on 我的个人博客</title><link>https://2005021046t-ctrl.github.io/my-blog/tags/awk/</link><description>Recent content in Awk on 我的个人博客</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Wed, 30 Sep 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://2005021046t-ctrl.github.io/my-blog/tags/awk/index.xml" rel="self" type="application/rss+xml"/><item><title>实验二：Linux 文件管理及文件过滤实践</title><link>https://2005021046t-ctrl.github.io/my-blog/posts/experiment-2/</link><pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate><guid>https://2005021046t-ctrl.github.io/my-blog/posts/experiment-2/</guid><description>&lt;p&gt;##实验目的与内容&lt;/p&gt;
+&lt;p&gt;本次实验练习 Linux 目录与文件创建、复制、移动、链接等操作，掌握 Vim 基本编辑与查找替换，以及 grep、sed、awk 和管道组合对文本进行检索、替换与统计。&lt;/p&gt;
+&lt;p&gt;##实验步骤摘要&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;使用 &lt;code&gt;mkdir -p&lt;/code&gt; 创建实验目录，&lt;code&gt;touch&lt;/code&gt; 与 &lt;code&gt;echo&lt;/code&gt; 创建测试文件。&lt;/li&gt;
+&lt;li&gt;使用 &lt;code&gt;cp&lt;/code&gt;、&lt;code&gt;mv&lt;/code&gt; 进行文件复制移动，通过 &lt;code&gt;ln&lt;/code&gt; 创建硬链接，&lt;code&gt;ln -s&lt;/code&gt; 创建软链接，并用 &lt;code&gt;file&lt;/code&gt; 查看差异。&lt;/li&gt;
+&lt;li&gt;使用 Vim 创建 &lt;code&gt;student_scores.txt&lt;/code&gt;，练习插入模式、普通模式、查找替换 &lt;code&gt;:%s/male/Man/g&lt;/code&gt; 以及保存退出。&lt;/li&gt;
+&lt;li&gt;使用 grep 进行关键字查找、忽略大小写、显示行号、反向匹配及正则匹配。&lt;/li&gt;
+&lt;li&gt;使用 sed 实现替换与删除，使用 awk 提取字段、条件过滤、统计总分平均分及按专业分组统计。&lt;/li&gt;
+&lt;li&gt;使用管道组合 &lt;code&gt;grep&lt;/code&gt;、&lt;code&gt;awk&lt;/code&gt;、&lt;code&gt;sort&lt;/code&gt;、&lt;code&gt;uniq -c&lt;/code&gt; 完成复杂文本处理并重定向输出。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;##实验总结&lt;/p&gt;
+&lt;p&gt;本次实验掌握了文件管理与链接机制，理解了 Vim 多模式操作，能够结合 grep、sed、awk 和管道完成文本检索、替换和统计分析。&lt;/p&gt;</description></item></channel></rss>

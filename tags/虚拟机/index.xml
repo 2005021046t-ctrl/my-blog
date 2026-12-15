@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>虚拟机 on 我的个人博客</title><link>https://2005021046t-ctrl.github.io/my-blog/tags/%E8%99%9A%E6%8B%9F%E6%9C%BA/</link><description>Recent content in 虚拟机 on 我的个人博客</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Wed, 09 Sep 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://2005021046t-ctrl.github.io/my-blog/tags/%E8%99%9A%E6%8B%9F%E6%9C%BA/index.xml" rel="self" type="application/rss+xml"/><item><title>实验一：Linux 安装及基本命令练习</title><link>https://2005021046t-ctrl.github.io/my-blog/posts/experiment-1/</link><pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate><guid>https://2005021046t-ctrl.github.io/my-blog/posts/experiment-1/</guid><description>&lt;p&gt;##实验目的与内容&lt;/p&gt;
+&lt;p&gt;本次实验主要练习 VMware/VirtualBox 虚拟机安装 Ubuntu/CentOS，配置网络模式（NAT/桥接），通过克隆或导入导出部署虚拟机，并利用 SSH 实现远程连接，同时熟悉基本目录操作命令。&lt;/p&gt;
+&lt;h2 id="实验步骤摘要"&gt;实验步骤摘要&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;新建虚拟机，分配内存、核心数及磁盘空间，挂载 Linux ISO 完成安装。&lt;/li&gt;
+&lt;li&gt;使用 &lt;code&gt;ip addr&lt;/code&gt; 查看虚拟机 IP，使用 &lt;code&gt;ping -c 4 www.baidu.com&lt;/code&gt; 测试外网连通性。&lt;/li&gt;
+&lt;li&gt;确认 SSH 服务状态：&lt;code&gt;systemctl status ssh&lt;/code&gt;，如未运行则启动并设为开机自启。&lt;/li&gt;
+&lt;li&gt;基本命令练习：&lt;code&gt;pwd&lt;/code&gt; 查看当前目录，&lt;code&gt;cd /etc&lt;/code&gt; 切换目录，&lt;code&gt;ls -l&lt;/code&gt; 查看详细内容，&lt;code&gt;cd ~&lt;/code&gt; 返回主目录。&lt;/li&gt;
+&lt;li&gt;克隆虚拟机时重新生成 MAC 地址，修改第二台主机名及 IP，使用 &lt;code&gt;ssh 用户名@第二台IP&lt;/code&gt; 远程登录验证。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;##实验总结&lt;/p&gt;
+&lt;p&gt;通过本次实验掌握了 Linux 虚拟机部署、网络配置和 SSH 远程登录流程，理解了桥接、NAT、仅主机三种网络模式的区别，并熟悉了常用的目录与文件操作命令。&lt;/p&gt;</description></item></channel></rss>

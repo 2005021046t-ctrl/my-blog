@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Shell on 我的个人博客</title><link>https://2005021046t-ctrl.github.io/my-blog/tags/shell/</link><description>Recent content in Shell on 我的个人博客</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Thu, 22 Oct 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://2005021046t-ctrl.github.io/my-blog/tags/shell/index.xml" rel="self" type="application/rss+xml"/><item><title>实验三：Linux Shell 编程及 Makefile 实践</title><link>https://2005021046t-ctrl.github.io/my-blog/posts/experiment-3/</link><pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate><guid>https://2005021046t-ctrl.github.io/my-blog/posts/experiment-3/</guid><description>&lt;p&gt;##实验目的与内容&lt;/p&gt;
+&lt;p&gt;本次实验练习使用 Vim 编写 Bash Shell 脚本，掌握变量、read 输入、条件判断、case 分支、for 循环、日期日志记录及脚本调试，并结合 Makefile 进行实践。&lt;/p&gt;
+&lt;h2 id="实验步骤摘要"&gt;实验步骤摘要&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;使用 &lt;code&gt;#!/bin/bash&lt;/code&gt; 声明解释器，编写脚本并通过 &lt;code&gt;chmod +x&lt;/code&gt; 赋予执行权限。&lt;/li&gt;
+&lt;li&gt;使用 &lt;code&gt;read -p&lt;/code&gt; 读取输入，利用 &lt;code&gt;if/elif/else&lt;/code&gt; 和 &lt;code&gt;case&lt;/code&gt; 进行条件判断。&lt;/li&gt;
+&lt;li&gt;使用 &lt;code&gt;date +&amp;quot;%Y-%m-%d-%H-%M-%S&amp;quot;&lt;/code&gt; 生成时间戳，结合 &lt;code&gt;tee -a&lt;/code&gt; 将运行信息同时输出到屏幕和日志文件。&lt;/li&gt;
+&lt;li&gt;使用 for 循环遍历命令行参数，判断文件或目录并执行备份复制。&lt;/li&gt;
+&lt;li&gt;使用 &lt;code&gt;bash -x 脚本名&lt;/code&gt; 调试脚本，排查变量与条件判断问题。&lt;/li&gt;
+&lt;li&gt;编写 Makefile 规则，结合 Shell 脚本完成自动化构建与交付练习。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;##实验总结&lt;/p&gt;
+&lt;p&gt;通过本次实验掌握了 Bash 脚本基本语法、条件与循环控制、日志记录和调试方法，理解了 Shell 脚本与 Makefile 在自动化任务中的作用。&lt;/p&gt;</description></item></channel></rss>

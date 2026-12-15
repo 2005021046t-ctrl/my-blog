@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://2005021046t-ctrl.github.io/my-blog/sitemap.xml
